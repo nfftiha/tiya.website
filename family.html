@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Nur Fatiha Binti Mohamad Hassan">
+    <meta name="description" content="My Family & Precious Memories — Nur Fatiha Binti Mohamad Hassan (Tiya's Little Space).">
+    <title>Family | Tiya's Little Space</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="family-page">
+
+    <!-- 0. TOP UTILITY BAR -->
+    <div class="top-utility-strip">
+        <div class="utility-inner">
+            <div class="clock-pill">
+                <span class="clock-dot"></span>
+                <span id="liveDateTime">MON, 30TH NOV 2026 • 11:01:00 PM</span>
+            </div>
+
+            <div class="lang-toggle">
+                <button type="button" id="btnLangEN" class="active" onclick="switchLang('EN')">EN</button>
+                <button type="button" id="btnLangBM" onclick="switchLang('BM')">BM</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. EDITORIAL HEADER & CLEAN 2-COLUMN HERO -->
+    <section class="hero-editorial-wrapper">
+        <div class="sparkle-layer" aria-hidden="true">
+            <span class="sparkle-star fam-hero-star-1">✦</span>
+            <span class="sparkle-star cream fam-hero-star-2">✧</span>
+            <span class="sparkle-star fam-hero-star-3">⋆</span>
+            <span class="sparkle-star cream fam-hero-star-4">✦</span>
+            <span class="sparkle-star fam-hero-star-5">✧</span>
+        </div>
+
+        <nav class="hero-nav-bar" aria-label="Main Navigation">
+            <a href="index.html" class="brand-mark">
+                <span class="script">Tiya</span>
+                <span class="sub">Nur Fatiha • Family</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" data-en="Home" data-bm="Utama">Home</a></li>
+                <li><a href="about.html" data-en="About Me" data-bm="Tentang Saya">About Me</a></li>
+                <li><a href="education.html" data-en="Education" data-bm="Pendidikan">Education</a></li>
+                <li><a href="experience.html" data-en="Experience" data-bm="Pengalaman">Experience</a></li>
+                <li><a href="family.html" class="active" data-en="Family" data-bm="Keluarga">Family</a></li>
+                <li><a href="gallery.html" data-en="Gallery" data-bm="Galeri">Gallery</a></li>
+                <li><a href="contact.html" data-en="Contact" data-bm="Hubungi">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-split-container">
+            <div class="hero-copy-col">
+                <span class="hero-kicker" data-en="✦ TIYA'S LITTLE SPACE • HEART & HOME" data-bm="✦ RUANG KECIL TIYA • KASIH & KELUARGA">✦ TIYA'S LITTLE SPACE • HEART &amp; HOME</span>
+                <h1>
+                    <span data-en="My" data-bm="Keluarga">My</span>
+                    <em data-en="Beloved Family" data-bm="Tersayang">Beloved Family</em>
+                </h1>
+                <p data-en="My little family, my biggest source of love and strength. I am grateful for the moments we share and the memories we continue to create together."
+                   data-bm="Keluarga kecilku, sumber kasih sayang dan kekuatan terbesarku. Saya amat bersyukur atas setiap detik yang dikongsi dan kenangan yang terus kami cipta bersama.">
+                    My little family, my biggest source of love and strength. I am grateful for the moments we share and the memories we continue to create together.
+                </p>
+                <div class="hero-btn-row">
+                    <a href="#family-moments" class="btn-pill-cream" data-en="Explore Memories ↓" data-bm="Lihat Kenangan ↓">Explore Memories ↓</a>
+                    <a href="#family-envelope" class="btn-pill-glass" data-en="✉ Read Family Note" data-bm="✉ Baca Surat Keluarga">✉ Read Family Note</a>
+                </div>
+            </div>
+
+            <div class="hero-frame-card">
+                <img src="familygroup.jpg" alt="My Little Family"
+                     onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/familygroup.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/familygroup.jpg';}">
+                <div class="hero-frame-caption">
+                    <strong>My Little Family</strong>
+                    <span>Love &amp; Strength</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. FAMILY PHILOSOPHY & TRIBUTE PANEL -->
+    <section class="tribute-band">
+        <div class="tribute-glass-box">
+            <div class="tribute-left">
+                <span class="kicker" data-en="BOND & GRATITUDE" data-bm="IKATAN & KESYUKURAN">BOND &amp; GRATITUDE</span>
+                <h2 data-en="Where Love Begins & Memories Stay Forever"
+                    data-bm="Tempat Kasih Bermula & Kenangan Kekal Abadi">
+                    Where Love Begins &amp; Memories Stay Forever
+                </h2>
+            </div>
+
+            <div class="tribute-right">
+                <blockquote
+                    data-en="“Every photograph holds a quiet story of love, gratitude, and the people who shaped who I am today.”"
+                    data-bm="“Setiap keping gambar menyimpan kisah kasih sayang, kesyukuran, dan insan-insan yang membentuk diri saya hari ini.”">
+                    “Every photograph holds a quiet story of love, gratitude, and the people who shaped who I am today.”
+                </blockquote>
+                <p data-en="From everyday laughter with my mother and younger sibling to cherished Hari Raya traditions and joyful gatherings with my cousin, family remains the anchor of my life."
+                   data-bm="Daripada tawa harian bersama ibu dan adik hingga tradisi indah Hari Raya serta detik ceria bersama sepupu, keluarga sentiasa menjadi tunjang kehidupan saya.">
+                    From everyday laughter with my mother and younger sibling to cherished Hari Raya traditions and joyful gatherings with my cousin, family remains the anchor of my life.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. THREE-COLUMN FAMILY PORTRAITS SECTION -->
+    <section class="collections-band" id="family-moments">
+        <div class="section-heading-center">
+            <span class="kicker" data-en="CHERISHED CHAPTERS" data-bm="BAB TERINDAH">CHERISHED CHAPTERS</span>
+            <h2><span data-en="Moments that" data-bm="Detik yang">Moments that</span> <em data-en="Stay with Me" data-bm="Kekal di Hati">Stay with Me</em></h2>
+        </div>
+
+        <div class="three-portraits-grid">
+            <!-- 1. My Little Family -->
+            <article class="portrait-story-card">
+                <div class="portrait-img-frame">
+                    <img src="familygroup.jpg" alt="My photo with my mother and younger sibling"
+                         onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/familygroup.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/familygroup.jpg';}">
+                </div>
+                <div class="portrait-card-body">
+                    <div class="card-sub-kicker">
+                        <span>01 • Immediate Family</span>
+                        <span>→</span>
+                    </div>
+                    <h3 data-en="My Little Family" data-bm="Keluarga Kecilku">My Little Family</h3>
+                    <p data-en="My little family, my biggest source of love and strength. I am grateful for the moments we share and the memories we continue to create together."
+                       data-bm="Keluarga kecilku, sumber kasih sayang dan kekuatan terbesarku. Saya amat bersyukur atas setiap detik yang dikongsi dan kenangan yang terus kami cipta bersama.">
+                        My little family, my biggest source of love and strength. I am grateful for the moments we share and the memories we continue to create together.
+                    </p>
+                </div>
+            </article>
+
+            <!-- 2. A Precious Raya Memory -->
+            <article class="portrait-story-card featured-center">
+                <div class="portrait-img-frame">
+                    <img src="raya.jpg" alt="Mother and father greeting each other by salam during Hari Raya"
+                         onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/raya.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/raya.jpg';}">
+                </div>
+                <div class="portrait-card-body">
+                    <div class="card-sub-kicker">
+                        <span>02 • In Loving Memory</span>
+                        <span>✦</span>
+                    </div>
+                    <h3 data-en="A Precious Raya Memory" data-bm="Kenangan Indah Hari Raya">A Precious Raya Memory</h3>
+                    <p data-en="A precious memory that I will always keep close to my heart. Moments like these remind me of the love and memories that will never fade. Although Dad is no longer with us, he will always be remembered."
+                       data-bm="Kenangan amat berharga yang akan sentiasa saya simpan rapat di hati. Detik seperti ini mengingatkan saya pada kasih sayang dan memori yang tidak akan pernah pudar. Walaupun Ayah telah tiada bersama kami, dia akan sentiasa dikenang.">
+                        A precious memory that I will always keep close to my heart. Moments like these remind me of the love and memories that will never fade. Although Dad is no longer with us, he will always be remembered.
+                    </p>
+                </div>
+            </article>
+
+            <!-- 3. Little Moments with Cousin -->
+            <article class="portrait-story-card">
+                <div class="portrait-img-frame">
+                    <img src="cousin.jpg" alt="Photo with my cousin"
+                         onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/cousin.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/cousin.jpg';}">
+                </div>
+                <div class="portrait-card-body">
+                    <div class="card-sub-kicker">
+                        <span>03 • Extended Bond</span>
+                        <span>→</span>
+                    </div>
+                    <h3 data-en="Little Moments with Cousin" data-bm="Detik Manis Bersama Sepupu">Little Moments with Cousin</h3>
+                    <p data-en="A little snapshot of a special bond. Grateful for the laughter, memories and moments shared with family."
+                       data-bm="Sekeping kenangan indah sebuah ikatan yang istimewa. Bersyukur atas gelak tawa, memori dan detik yang dikongsi bersama keluarga.">
+                        A little snapshot of a special bond. Grateful for the laughter, memories and moments shared with family.
+                    </p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 4. INTERACTIVE OPEN/CLOSE ENVELOPE NOTE SECTION -->
+    <section class="envelope-section-band" id="family-envelope">
+        <div class="envelope-panel-container">
+            <div class="sparkle-layer" aria-hidden="true">
+                <span class="sparkle-star fam-env-star-1">✦</span>
+                <span class="sparkle-star cream fam-env-star-2">✧</span>
+                <span class="sparkle-star fam-env-star-3">⋆</span>
+                <span class="sparkle-star cream fam-env-star-4">✦</span>
+            </div>
+
+            <div class="envelope-header">
+                <span data-en="✦ INTERACTIVE KEEPSAKE NOTE" data-bm="✦ SURAT KENANGAN INTERAKTIF">✦ INTERACTIVE KEEPSAKE NOTE</span>
+                <h2><span data-en="A Letter" data-bm="Sepucuk Surat">A Letter</span> <em data-en="From My Heart" data-bm="Dari Hati Saya">From My Heart</em></h2>
+                <p data-en="Click the envelope seal below to open or close the note" data-bm="Klik pada cop mohor sampul di bawah untuk membuka atau menutup surat">Click the envelope seal below to open or close the note</p>
+            </div>
+
+            <div class="envelope-stage">
+                <div class="envelope-wrapper" id="familyEnvelope" onclick="toggleFamilyEnvelope(event)" role="button" tabindex="0" aria-expanded="false" aria-label="Open or close family note">
+                    <div class="envelope-shell">
+                        <div class="envelope-flap"></div>
+                        <div class="envelope-pocket-overlay"></div>
+
+                        <!-- Wax Seal Button -->
+                        <div class="wax-seal-badge">
+                            <span class="sym">✦</span>
+                            <small data-en="Open" data-bm="Buka">Open</small>
+                        </div>
+
+                        <!-- Closed Envelope Front -->
+                        <div class="envelope-closed-front">
+                            <h3 data-en="To My Dearest Family" data-bm="Buat Keluargaku Tersayang">To My Dearest Family</h3>
+                            <span data-en="Tap to open envelope ✉" data-bm="Klik untuk buka sampul ✉">Tap to open envelope ✉</span>
+                        </div>
+
+                        <!-- Opened Letter Content -->
+                        <div class="letter-paper-sheet" onclick="event.stopPropagation()">
+                            <div class="letter-top-meta">
+                                <span>Tiya's Little Space</span>
+                                <span>Personal Note 🤍</span>
+                            </div>
+
+                            <h4 data-en="To My Dearest Family," data-bm="Buat Keluargaku Tersayang,">To My Dearest Family,</h4>
+
+                            <p data-en="I just want you to know how much I love and appreciate all of you. Thank you for being part of my life and for all the little moments and memories that I will always treasure."
+                               data-bm="Saya cuma ingin kalian tahu betapa saya menyayangi dan menghargai setiap seorang daripada kalian. Terima kasih kerana menjadi sebahagian daripada hidup saya serta untuk segala detik kecil dan kenangan yang akan sentiasa saya hargai.">
+                                I just want you to know how much I love and appreciate all of you. Thank you for being part of my life and for all the little moments and memories that I will always treasure.
+                            </p>
+
+                            <p data-en="No matter what life brings, I hope we will always stay strong, close and happy together. May Allah always protect us, bless our family with good health, happiness and endless blessings."
+                               data-bm="Walau apa jua ujian hidup yang mendatang, saya berharap kita akan sentiasa kekal kuat, rapat dan bahagia bersama. Semoga Allah sentiasa melindungi kita, merahmati keluarga kita dengan kesihatan yang baik, kebahagiaan dan keberkatan yang berpanjangan.">
+                                No matter what life brings, I hope we will always stay strong, close and happy together. May Allah always protect us, bless our family with good health, happiness and endless blessings.
+                            </p>
+
+                            <p data-en="I love you all, always and forever. 🤍"
+                               data-bm="Saya sayang kalian semua, selamanya. 🤍">
+                                I love you all, always and forever. 🤍
+                            </p>
+
+                            <div class="letter-signoff">
+                                <div class="sig">
+                                    With love,<br>
+                                    Tiya ♡
+                                </div>
+                                <button type="button" class="close-envelope-btn" onclick="closeFamilyEnvelope(event)" data-en="Close Envelope ✕" data-bm="Tutup Sampul ✕">Close Envelope ✕</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CHILDHOOD MEMORY SPOTLIGHT BENTO CARD (sibling.jpg) -->
+    <section class="childhood-banner-band" id="childhood-spotlight">
+        <div class="childhood-banner-card">
+            <div class="childhood-photo-box">
+                <img src="sibling.jpg" alt="Me and my younger sibling when we were little"
+                     onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/sibling.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/sibling.jpg';}">
+            </div>
+
+            <div class="childhood-copy-box">
+                <span class="kicker" data-en="✦ Childhood Archive • Sibling Bond" data-bm="✦ Arkib Zaman Kecil • Ikatan Adik-Beradik">✦ Childhood Archive • Sibling Bond</span>
+                <h2>
+                    <span data-en="Growing Up" data-bm="Membesar">Growing Up</span>
+                    <em data-en="Side by Side" data-bm="Bersama Adik">Side by Side</em>
+                </h2>
+                <p data-en="A nostalgic throw-back of me and my younger sibling from our childhood days. Through every stage of growing up, having each other by our side has filled our home with endless laughter, care, and unforgettable memories."
+                   data-bm="Imbauan kenangan manis saya dan adik semasa zaman kanak-kanak. Melalui setiap fasa membesar, kehadiran satu sama lain sentiasa memenuhi rumah kami dengan gelak tawa, kasih sayang, dan memori yang tidak dapat dilupakan.">
+                    A nostalgic throw-back of me and my younger sibling from our childhood days. Through every stage of growing up, having each other by our side has filled our home with endless laughter, care, and unforgettable memories.
+                </p>
+                <a href="gallery.html" class="btn-navy-solid" data-en="Continue to Gallery →" data-bm="Teruskan ke Galeri →">Continue to Gallery →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FOOTER -->
+    <footer>
+        <div class="footer-wrap">
+            <div>
+                <div class="footer-brand">Tiya's Little Space • Nur Fatiha</div>
+                <div class="footer-sitemap">
+                    <span>SITE MAP:</span>
+                    <a href="index.html">HOME</a> <span>·</span>
+                    <a href="about.html">ABOUT</a> <span>·</span>
+                    <a href="education.html">EDUCATION</a> <span>·</span>
+                    <a href="experience.html">EXPERIENCE</a> <span>·</span>
+                    <a href="family.html">FAMILY</a> <span>·</span>
+                    <a href="gallery.html">GALLERY</a> <span>·</span>
+                    <a href="contact.html">CONTACT</a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <div>IMD 318 • Personal Website Project</div>
+                <div>Created: 30th November 2026 • Last Updated: 30th November 2026</div>
+                <div class="footer-copyright">&copy; 2026 Nur Fatiha Binti Mohamad Hassan</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function getOrdinalSuffix(day) {
+            if (day > 3 && day < 21) return 'TH';
+            switch (day % 10) {
+                case 1: return 'ST';
+                case 2: return 'ND';
+                case 3: return 'RD';
+                default: return 'TH';
+            }
+        }
+
+        function updateLiveClock() {
+            const el = document.getElementById('liveDateTime');
+            if (!el) return;
+            const now = new Date();
+            const days = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
+            const months = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+            const dayNum = now.getDate();
+            const datePart = `${days[now.getDay()]}, ${dayNum}${getOrdinalSuffix(dayNum)} ${months[now.getMonth()]} ${now.getFullYear()}`;
+            const timePart = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true });
+            el.textContent = `${datePart} • ${timePart}`;
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        function switchLang(lang) {
+            try { localStorage.setItem('tiya_lang', lang); } catch (e) {}
+            document.getElementById('btnLangEN')?.classList.toggle('active', lang === 'EN');
+            document.getElementById('btnLangBM')?.classList.toggle('active', lang === 'BM');
+            document.querySelectorAll('[data-en][data-bm]').forEach(el => {
+                el.textContent = lang === 'BM' ? el.getAttribute('data-bm') : el.getAttribute('data-en');
+            });
+        }
+        let savedLang = 'EN';
+        try { savedLang = localStorage.getItem('tiya_lang') || 'EN'; } catch (e) {}
+        switchLang(savedLang);
+
+        function toggleFamilyEnvelope(e) {
+            const env = document.getElementById('familyEnvelope');
+            if (!env) return;
+            const isOpen = env.classList.toggle('is-open');
+            env.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        }
+
+        function closeFamilyEnvelope(e) {
+            if (e) e.stopPropagation();
+            const env = document.getElementById('familyEnvelope');
+            if (!env) return;
+            env.classList.remove('is-open');
+            env.setAttribute('aria-expanded', 'false');
+        }
+
+        document.getElementById('familyEnvelope')?.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                toggleFamilyEnvelope(e);
+            }
+        });
+    </script>
+
+</body>
+</html>

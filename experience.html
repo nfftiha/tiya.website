@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Nur Fatiha Binti Mohamad Hassan">
+    <meta name="description" content="My Working Experience — Career Journey of Nur Fatiha Binti Mohamad Hassan (Tiya) at Alpro Pharmacy and Agensi Pekerjaan GMRecruitment Sdn. Bhd.">
+    <title>Working Experience | Tiya's Little Space</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="experience-page">
+
+    <!-- 0. TOP UTILITY BAR -->
+    <div class="top-utility-strip">
+        <div class="utility-inner">
+            <div class="clock-pill">
+                <span class="clock-dot"></span>
+                <span id="liveDateTime">MON, 30TH NOV 2026 • 10:52:00 PM</span>
+            </div>
+
+            <div class="lang-toggle">
+                <button type="button" id="btnLangEN" class="active" onclick="switchLang('EN')">EN</button>
+                <button type="button" id="btnLangBM" onclick="switchLang('BM')">BM</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. HERO SECTION WITH FLOATING STAR ANIMATION -->
+    <section class="hero-editorial-section">
+        <div class="floating-stars-layer" aria-hidden="true">
+            <span class="star-particle hero-star-1">✦</span>
+            <span class="star-particle cream hero-star-2">✧</span>
+            <span class="star-particle hero-star-3">⋆</span>
+            <span class="star-particle cream hero-star-4">✦</span>
+            <span class="star-particle hero-star-5">✦</span>
+            <span class="star-particle cream hero-star-6">✧</span>
+            <span class="star-particle hero-star-7">⋆</span>
+        </div>
+
+        <nav class="site-navbar" aria-label="Main Navigation">
+            <a href="index.html" class="brand-logo">
+                <span class="script">Tiya</span>
+                <span class="sub-label">Nur Fatiha • Working Experience</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" data-en="Home" data-bm="Utama">Home</a></li>
+                <li><a href="about.html" data-en="About Me" data-bm="Tentang Saya">About Me</a></li>
+                <li><a href="education.html" data-en="Education" data-bm="Pendidikan">Education</a></li>
+                <li><a href="experience.html" class="active" data-en="Experience" data-bm="Pengalaman">Experience</a></li>
+                <li><a href="family.html" data-en="Family" data-bm="Keluarga">Family</a></li>
+                <li><a href="gallery.html" data-en="Gallery" data-bm="Galeri">Gallery</a></li>
+                <li><a href="contact.html" data-en="Contact" data-bm="Hubungi">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content-grid">
+            <div>
+                <span class="hero-eyebrow" data-en="✦ CAREER JOURNEY • 2024 – 2026" data-bm="✦ PERJALANAN KERJAYA • 2024 – 2026">✦ CAREER JOURNEY • 2024 – 2026</span>
+                <h1 class="hero-title">
+                    <span data-en="My Working" data-bm="Pengalaman">My Working</span>
+                    <em data-en="Experience" data-bm="Bekerja">Experience</em>
+                </h1>
+
+                <p class="hero-description"
+                   data-en="Every experience has taught me something valuable. From my first job after SPM to my internship during my diploma studies, each opportunity has helped me gain new skills, confidence and knowledge about the working environment."
+                   data-bm="Setiap pengalaman telah mengajar saya sesuatu yang amat bermakna. Bermula daripada pekerjaan pertama selepas SPM hingga latihan industri semasa pengajian diploma, setiap peluang membantu saya membina kemahiran baharu, keyakinan diri dan pengetahuan tentang alam pekerjaan.">
+                    Every experience has taught me something valuable. From my first job after SPM to my internship during my diploma studies, each opportunity has helped me gain new skills, confidence and knowledge about the working environment.
+                </p>
+
+                <div class="hero-quick-pills">
+                    <a href="#alpro-section" class="hero-pill-link">01 • Alpro Pharmacy (2024)</a>
+                    <a href="#gm-section" class="hero-pill-link outline">02 • GMRecruitment Intern (2026)</a>
+                </div>
+            </div>
+
+            <!-- Dual Photo Preview Collage -->
+            <div class="hero-visual-collage">
+                <div class="collage-card">
+                    <img src="alpro.jpg" alt="Alpro Pharmacy"
+                         onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/alpro.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/alpro.jpg';}">
+                    <div class="cap">
+                        <small>1st Mar – 1st Jun 2024</small>
+                        <strong>Alpro Pharmacy</strong>
+                    </div>
+                </div>
+
+                <div class="collage-card offset">
+                    <img src="GMRecruitment.jpg" alt="GMRecruitment Office"
+                         onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/GMRecruitment.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/GMRecruitment.jpg';}">
+                    <div class="cap">
+                        <small>27th Jul – 18th Sep 2026</small>
+                        <strong>GMRecruitment Sdn. Bhd.</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. CHAPTER 01 & CHAPTER 02 — STRUCTURED EDITORIAL BENTO CARDS -->
+    <div class="experience-section-wrapper">
+
+        <!-- CHAPTER 01: ALPRO PHARMACY -->
+        <section class="experience-bento-card" id="alpro-section">
+            <div class="editorial-split-grid">
+                <div class="editorial-image-card">
+                    <img src="alpro.jpg" alt="Alpro Pharmacy, Bandar Dato Onn"
+                         onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/alpro.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/alpro.jpg';}">
+                    <div class="image-card-footer">
+                        <strong>Alpro Pharmacy, Bandar Dato Onn</strong>
+                        <span>Post-SPM Role</span>
+                    </div>
+                </div>
+
+                <div>
+                    <span class="chapter-badge" data-en="01 • First Working Experience" data-bm="01 • Pengalaman Kerja Pertama">01 • First Working Experience</span>
+                    <h2 class="chapter-heading">
+                        Alpro Pharmacy – <em data-en="Pharmacy Assistant" data-bm="Pembantu Farmasi">Pharmacy Assistant</em>
+                    </h2>
+
+                    <div class="details-box">
+                        <div class="detail-line">
+                            <span data-en="Company" data-bm="Syarikat">Company</span>
+                            <strong>Alpro Pharmacy, Bandar Dato Onn</strong>
+                        </div>
+                        <div class="detail-line">
+                            <span data-en="Position" data-bm="Jawatan">Position</span>
+                            <strong>Pharmacy Assistant</strong>
+                        </div>
+                        <div class="detail-line">
+                            <span data-en="Duration" data-bm="Tempoh">Duration</span>
+                            <strong>1st March 2024 – 1st June 2024</strong>
+                        </div>
+                    </div>
+
+                    <p class="story-summary"
+                       data-en="My first working experience after completing SPM introduced me to real-world customer service and daily retail operations."
+                       data-bm="Pengalaman bekerja pertama saya selepas menamatkan SPM memperkenalkan saya kepada khidmat pelanggan sebenar dan operasi harian farmasi.">
+                        My first working experience after completing SPM introduced me to real-world customer service and daily retail operations.
+                    </p>
+
+                    <div class="scope-box">
+                        <span class="scope-title" data-en="Key Highlights & Contributions" data-bm="Perkara Utama & Sumbangan">Key Highlights &amp; Contributions</span>
+                        <ul class="scope-list">
+                            <li data-en="Gained valuable early exposure to a fast-paced professional working environment."
+                                data-bm="Memperoleh pendedahan awal yang berharga dalam persekitaran kerja profesional yang dinamik.">
+                                Gained valuable early exposure to a fast-paced professional working environment.
+                            </li>
+                            <li data-en="Assisted customers politely and practiced effective day-to-day communication."
+                                data-bm="Membantu pelanggan dengan mesra dan mempraktikkan komunikasi harian yang berkesan.">
+                                Assisted customers politely and practiced effective day-to-day communication.
+                            </li>
+                            <li data-en="Built stronger self-confidence, discipline, and workplace responsibility."
+                                data-bm="Membina keyakinan diri, disiplin, serta rasa tanggungjawab yang lebih tinggi di tempat kerja.">
+                                Built stronger self-confidence, discipline, and workplace responsibility.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHAPTER 02: GMRECRUITMENT INTERNSHIP -->
+        <section class="experience-bento-card" id="gm-section">
+            <div class="editorial-split-grid reverse">
+                <div>
+                    <span class="chapter-badge" data-en="02 • Diploma Industrial Training" data-bm="02 • Latihan Industri Diploma">02 • Diploma Industrial Training</span>
+                    <h2 class="chapter-heading">
+                        GMRecruitment – <em data-en="Human Resources Intern" data-bm="Pelatih Sumber Manusia">Human Resources Intern</em>
+                    </h2>
+
+                    <div class="details-box">
+                        <div class="detail-line">
+                            <span data-en="Company" data-bm="Syarikat">Company</span>
+                            <strong>Agensi Pekerjaan GMRecruitment Sdn. Bhd.</strong>
+                        </div>
+                        <div class="detail-line">
+                            <span data-en="Position" data-bm="Jawatan">Position</span>
+                            <strong>Human Resources Intern</strong>
+                        </div>
+                        <div class="detail-line">
+                            <span data-en="Duration" data-bm="Tempoh">Duration</span>
+                            <strong>27th July 2026 – 18th September 2026</strong>
+                        </div>
+                        <div class="detail-line">
+                            <span data-en="Department" data-bm="Jabatan">Department</span>
+                            <strong>Human Resources</strong>
+                        </div>
+                    </div>
+
+                    <p class="story-summary"
+                       data-en="Completed during my Semester 4 break, allowing me to apply my Diploma in Information Management knowledge directly into HR administration."
+                       data-bm="Dijalankan semasa cuti Semester 4, membolehkan saya mengaplikasikan ilmu Diploma Pengurusan Maklumat secara langsung dalam pentadbiran Sumber Manusia.">
+                        Completed during my Semester 4 break, allowing me to apply my Diploma in Information Management knowledge directly into HR administration.
+                    </p>
+
+                    <div class="scope-box">
+                        <span class="scope-title" data-en="Key Responsibilities & Tasks" data-bm="Tanggungjawab & Tugasan Utama">Key Responsibilities &amp; Tasks</span>
+                        <ul class="scope-list">
+                            <li data-en="Updated and maintained accurate employee and candidate records systematically."
+                                data-bm="Mengemas kini dan menyelenggara rekod pekerja serta calon secara sistematik dan tepat.">
+                                Updated and maintained accurate employee and candidate records systematically.
+                            </li>
+                            <li data-en="Managed HR datasets using Microsoft Excel and prepared monthly reports."
+                                data-bm="Mengurus data Sumber Manusia menggunakan Microsoft Excel serta menyediakan laporan bulanan.">
+                                Managed HR datasets using Microsoft Excel and prepared monthly reports.
+                            </li>
+                            <li data-en="Screened candidate resumes and assisted in preparing structured applicant profiles."
+                                data-bm="Menyaring resume calon dan membantu penyediaan profil pemohon secara teratur.">
+                                Screened candidate resumes and assisted in preparing structured applicant profiles.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="editorial-image-card">
+                    <img src="GMRecruitment.jpg" alt="Agensi Pekerjaan GMRecruitment Sdn. Bhd. Office"
+                         onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/GMRecruitment.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/GMRecruitment.jpg';}">
+                    <div class="image-card-footer">
+                        <strong>Agensi Pekerjaan GMRecruitment Sdn. Bhd.</strong>
+                        <span>Semester 4 Break</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- 3. WORKPLACE SKILLS & COMPETENCIES WITH FLOATING STARS -->
+    <section class="skills-strip-band">
+        <div class="skills-panel-inner">
+            <div class="floating-stars-layer" aria-hidden="true">
+                <span class="star-particle cream skill-star-1">✦</span>
+                <span class="star-particle skill-star-2">✧</span>
+                <span class="star-particle cream skill-star-3">⋆</span>
+            </div>
+
+            <div class="skills-strip-header">
+                <span data-en="KEY SKILLS GAINED ALONG THE WAY" data-bm="KEMAHIRAN UTAMA YANG DIPEROLEH">KEY SKILLS GAINED ALONG THE WAY</span>
+                <span>2024 – 2026</span>
+            </div>
+
+            <div class="skills-grid-4">
+                <div class="skill-item-card">
+                    <span class="icon">✦</span>
+                    <h3 data-en="Customer Communication" data-bm="Komunikasi Pelanggan">Customer Communication</h3>
+                    <p data-en="Confident interpersonal communication and customer service developed during retail pharmacy operations."
+                       data-bm="Komunikasi interpersonal dan khidmat pelanggan yang yakin dibina semasa bertugas di farmasi.">
+                        Confident interpersonal communication and customer service developed during retail pharmacy operations.
+                    </p>
+                </div>
+
+                <div class="skill-item-card">
+                    <span class="icon">◈</span>
+                    <h3 data-en="Records Management" data-bm="Pengurusan Rekod">Records Management</h3>
+                    <p data-en="Systematic updating and maintenance of employee and candidate records using Information Management practices."
+                       data-bm="Mengemas kini dan menyelenggara rekod pekerja serta calon secara sistematik mengikut amalan Pengurusan Maklumat.">
+                        Systematic updating and maintenance of employee and candidate records using Information Management practices.
+                    </p>
+                </div>
+
+                <div class="skill-item-card">
+                    <span class="icon">❖</span>
+                    <h3 data-en="Microsoft Excel & Reporting" data-bm="Microsoft Excel & Laporan">Microsoft Excel &amp; Reporting</h3>
+                    <p data-en="Organising HR datasets, verifying tracking sheets, and preparing accurate monthly administrative reports."
+                       data-bm="Menyusun data HR, menyemak hamparan rekod dan menyediakan laporan pentadbiran bulanan yang tepat.">
+                        Organising HR datasets, verifying tracking sheets, and preparing accurate monthly administrative reports.
+                    </p>
+                </div>
+
+                <div class="skill-item-card">
+                    <span class="icon">✧</span>
+                    <h3 data-en="Resume Screening" data-bm="Saringan Resume">Resume Screening</h3>
+                    <p data-en="Screening candidate resumes and assisting with structured applicant profile documentation in Human Resources."
+                       data-bm="Menyaring resume calon dan membantu penyediaan profil pemohon secara teratur di Jabatan Sumber Manusia.">
+                        Screening candidate resumes and assisting with structured applicant profile documentation in Human Resources.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CLEAN BENTO CLOSING STRIP -->
+    <section class="next-chapter-band">
+        <div class="next-chapter-card">
+            <div class="floating-stars-layer" aria-hidden="true">
+                <span class="star-particle next-star-1">✦</span>
+                <span class="star-particle cream next-star-2">✧</span>
+            </div>
+
+            <div class="next-chapter-copy">
+                <span data-en="✦ CONTINUING MY PORTFOLIO" data-bm="✦ MENERUSKAN PORTFOLIO SAYA">✦ CONTINUING MY PORTFOLIO</span>
+                <h3 data-en="Ready for New Opportunities & Growth" data-bm="Bersedia untuk Peluang & Pengalaman Baharu">Ready for New Opportunities &amp; Growth</h3>
+                <p data-en="Thank you for exploring my working journey. Feel free to continue browsing my family story or get in touch directly."
+                   data-bm="Terima kasih kerana menelusuri perjalanan kerjaya saya. Teruskan meneroka kisah keluarga saya atau hubungi saya secara terus.">
+                    Thank you for exploring my working journey. Feel free to continue browsing my family story or get in touch directly.
+                </p>
+            </div>
+
+            <div class="next-chapter-actions">
+                <a href="family.html" class="btn-cream-solid" data-en="Explore Family →" data-bm="Lihat Keluarga →">Explore Family →</a>
+                <a href="contact.html" class="btn-glass-ghost" data-en="Contact Me" data-bm="Hubungi Saya">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FOOTER -->
+    <footer>
+        <div class="footer-wrap">
+            <div>
+                <div class="footer-brand">Tiya's Little Space • Nur Fatiha</div>
+                <div class="footer-sitemap">
+                    <span>SITE MAP:</span>
+                    <a href="index.html">HOME</a> <span>·</span>
+                    <a href="about.html">ABOUT</a> <span>·</span>
+                    <a href="education.html">EDUCATION</a> <span>·</span>
+                    <a href="experience.html">EXPERIENCE</a> <span>·</span>
+                    <a href="family.html">FAMILY</a> <span>·</span>
+                    <a href="gallery.html">GALLERY</a> <span>·</span>
+                    <a href="contact.html">CONTACT</a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <div>IMD 318 • Personal Website Project</div>
+                <div>Created: 30th November 2026 • Last Updated: 30th November 2026</div>
+                <div class="footer-copyright">&copy; 2026 Nur Fatiha Binti Mohamad Hassan</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function getOrdinalSuffix(day) {
+            if (day > 3 && day < 21) return 'TH';
+            switch (day % 10) {
+                case 1: return 'ST';
+                case 2: return 'ND';
+                case 3: return 'RD';
+                default: return 'TH';
+            }
+        }
+
+        function updateLiveClock() {
+            const el = document.getElementById('liveDateTime');
+            if (!el) return;
+            const now = new Date();
+            const days = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
+            const months = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+            const dayNum = now.getDate();
+            const datePart = `${days[now.getDay()]}, ${dayNum}${getOrdinalSuffix(dayNum)} ${months[now.getMonth()]} ${now.getFullYear()}`;
+            const timePart = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true });
+            el.textContent = `${datePart} • ${timePart}`;
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        function switchLang(lang) {
+            try { localStorage.setItem('tiya_lang', lang); } catch (e) {}
+            document.getElementById('btnLangEN')?.classList.toggle('active', lang === 'EN');
+            document.getElementById('btnLangBM')?.classList.toggle('active', lang === 'BM');
+            document.querySelectorAll('[data-en][data-bm]').forEach(el => {
+                el.textContent = lang === 'BM' ? el.getAttribute('data-bm') : el.getAttribute('data-en');
+            });
+        }
+        let savedLang = 'EN';
+        try { savedLang = localStorage.getItem('tiya_lang') || 'EN'; } catch (e) {}
+        switchLang(savedLang);
+    </script>
+
+</body>
+</html>

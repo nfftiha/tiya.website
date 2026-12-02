@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Nur Fatiha Binti Mohamad Hassan">
+    <meta name="description" content="About Nur Fatiha Binti Mohamad Hassan (Tiya) — Personal Profile, Hobbies, Favourite Things & Spotify.">
+    <title>Tiya | About Me</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 0. TOP UTILITY BAR -->
+    <div class="top-utility-strip">
+        <div class="utility-inner">
+            <div class="clock-pill">
+                <span class="clock-dot"></span>
+                <span id="liveDateTime">MON, 30TH NOV 2026 • 10:08:00 PM</span>
+            </div>
+
+            <form class="search-pill" onsubmit="searchPortfolio(event)">
+                <span class="search-icon about-search-icon">🔍</span>
+                <input type="text" id="portfolioSearchInput" placeholder="Search Tiya's space...">
+            </form>
+
+            <div class="lang-toggle">
+                <button type="button" id="btnLangEN" class="active" onclick="switchLang('EN')">EN</button>
+                <button type="button" id="btnLangBM" onclick="switchLang('BM')">BM</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. EDITORIAL HEADER -->
+    <header>
+        <a href="index.html" class="brand-signature">
+            <span class="script-title">Tiya</span>
+            <span class="sub-label">Nur Fatiha • Personal Space</span>
+        </a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" data-en="Home" data-bm="Utama">Home</a></li>
+                <li><a href="about.html" class="active" data-en="About Me" data-bm="Tentang Saya">About Me</a></li>
+                <li><a href="education.html" data-en="Education" data-bm="Pendidikan">Education</a></li>
+                <li><a href="experience.html" data-en="Experience" data-bm="Pengalaman">Experience</a></li>
+                <li><a href="family.html" data-en="Family" data-bm="Keluarga">Family</a></li>
+                <li><a href="gallery.html" data-en="Gallery" data-bm="Galeri">Gallery</a></li>
+                <li><a href="contact.html" data-en="Contact" data-bm="Hubungi">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="education.html" class="nav-cta-btn" data-en="Academic Journey →" data-bm="Perjalanan Akademik →">Academic Journey →</a>
+    </header>
+
+    <!-- 2. CLEAN HERO SECTION -->
+    <section class="editorial-hero">
+        <div>
+            <div class="hero-headline">
+                <span class="line-script" data-en="Hello, I'm" data-bm="Hai, Saya">Hello, I'm</span>
+                <span class="line-caps">NUR FATIHA</span>
+            </div>
+
+            <p class="hero-bio-text"
+               data-en="Hi! My name is Nur Fatiha, but you can call me Tiya. I am currently pursuing a Diploma in Information Management at Universiti Teknologi MARA (UiTM), Johor."
+               data-bm="Hai! Nama saya Nur Fatiha, tetapi anda boleh memanggil saya Tiya. Saya kini sedang melanjutkan pengajian Diploma Pengurusan Maklumat di Universiti Teknologi MARA (UiTM), Johor.">
+                Hi! My name is Nur Fatiha, but you can call me Tiya. I am currently pursuing a Diploma in Information Management at Universiti Teknologi MARA (UiTM), Johor.
+            </p>
+
+            <div class="hero-action-row">
+                <a href="#personal-info" class="btn-editorial-solid" data-en="Personal Details" data-bm="Maklumat Peribadi">Personal Details</a>
+                <a href="#favourite-song" class="editorial-arrow-line" data-en="My Favourite Song" data-bm="Lagu Kegemaran">My Favourite Song</a>
+            </div>
+        </div>
+
+        <!-- Oval Portrait Frame -->
+        <div class="oval-portrait-stage">
+            <div class="oval-outer-ring" onclick="triggerUpload('aboutOval')" title="Click to change photo">
+                <span class="oval-flourish">✦ N.F. ✦</span>
+                <input type="file" id="file_aboutOval" accept="image/*" class="hidden-input" onchange="handleUpload(event, 'aboutOval')">
+
+                <div class="oval-photo-inner">
+                    <img id="img_aboutOval" src="images/me.jpg" alt="Nur Fatiha Binti Mohamad Hassan"
+                         onerror="if(!this.dataset.triedRoot){this.dataset.triedRoot='1';this.src='me.jpg';}else{this.style.display='none';}">
+                    <svg viewBox="0 0 330 430" width="100%" height="100%">
+                        <rect width="330" height="430" fill="#0D1F38"/>
+                        <circle cx="165" cy="185" r="54" fill="#122949" stroke="#E5D6BD" stroke-width="1.2"/>
+                        <text x="165" y="193" text-anchor="middle" fill="#FBF8F3" font-family="serif" font-size="24" letter-spacing="3">TIYA</text>
+                        <text x="165" y="285" text-anchor="middle" fill="#8FB3D9" font-family="sans-serif" font-size="10" letter-spacing="2">ME.JPG</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PERSONAL INFORMATION -->
+    <section class="dossier-section" id="personal-info">
+        <div class="editorial-section-title">
+            <h2><span data-en="Personal" data-bm="Maklumat">Personal</span> <em data-en="Information" data-bm="Peribadi">Information</em></h2>
+        </div>
+
+        <div class="profile-sheet">
+            <div class="profile-grid-clean">
+                <div class="profile-item">
+                    <span class="p-label" data-en="Full Name" data-bm="Nama Penuh">Full Name</span>
+                    <span class="p-value">Nur Fatiha Binti Mohamad Hassan</span>
+                </div>
+
+                <div class="profile-item">
+                    <span class="p-label" data-en="Nickname" data-bm="Nama Panggilan">Nickname</span>
+                    <span class="p-value">Tiya</span>
+                </div>
+
+                <div class="profile-item">
+                    <span class="p-label" data-en="Date of Birth" data-bm="Tarikh Lahir">Date of Birth</span>
+                    <span class="p-value">26 August 2006</span>
+                </div>
+
+                <div class="profile-item">
+                    <span class="p-label" data-en="Age" data-bm="Umur">Age</span>
+                    <span class="p-value">20 Years Old</span>
+                </div>
+
+                <div class="profile-item">
+                    <span class="p-label" data-en="Place of Birth" data-bm="Tempat Lahir">Place of Birth</span>
+                    <span class="p-value">Johor Bahru, Johor, Malaysia</span>
+                </div>
+
+                <div class="profile-item">
+                    <span class="p-label" data-en="Current Hometown" data-bm="Tempat Tinggal">Current Hometown</span>
+                    <span class="p-value">Johor Bahru, Johor, Malaysia</span>
+                </div>
+
+                <div class="profile-item">
+                    <span class="p-label" data-en="Siblings" data-bm="Adik-Beradik">Siblings</span>
+                    <span class="p-value">2 Siblings</span>
+                </div>
+
+                <div class="profile-item">
+                    <span class="p-label" data-en="Website Name" data-bm="Nama Laman Web">Website Name</span>
+                    <span class="p-value">Tiya</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. HOBBIES & INTERESTS -->
+    <section class="hobbies-section">
+        <div class="editorial-section-title">
+            <h2><span data-en="Hobbies &" data-bm="Hobi &">Hobbies &amp;</span> <em data-en="Interests" data-bm="Minat">Interests</em></h2>
+        </div>
+
+        <div class="signature-cards-3">
+            <!-- Card 01 -->
+            <div class="sig-card">
+                <div class="sig-card-art" onclick="triggerUpload('interestMusic')" title="Click to upload music.jpg">
+                    <input type="file" id="file_interestMusic" accept="image/*" class="hidden-input" onchange="handleUpload(event, 'interestMusic')">
+                    <img id="img_interestMusic" src="images/music.jpg" alt="Listening to Music"
+                         onerror="if(!this.dataset.triedRoot){this.dataset.triedRoot='1';this.src='music.jpg';}else{this.style.display='none';}">
+                    <div class="sig-monogram-badge">🎧</div>
+                </div>
+                <h3 data-en="LISTENING TO MUSIC" data-bm="MENDENGAR MUZIK">LISTENING TO MUSIC</h3>
+                <p data-en="Finding calm, focus, and comfort through soulful playlists while studying or unwinding."
+                   data-bm="Mencari ketenangan dan fokus melalui alunan muzik pilihan ketika mengulang kaji pelajaran atau berehat.">
+                    Finding calm, focus, and comfort through soulful playlists while studying or unwinding.
+                </p>
+                <span class="sig-tag">INTEREST 01 →</span>
+            </div>
+
+            <!-- Card 02 -->
+            <div class="sig-card">
+                <div class="sig-card-art" onclick="triggerUpload('interestFood')" title="Click to upload food.jpg">
+                    <input type="file" id="file_interestFood" accept="image/*" class="hidden-input" onchange="handleUpload(event, 'interestFood')">
+                    <img id="img_interestFood" src="images/food.jpg" alt="Food Photography"
+                         onerror="if(!this.dataset.triedRoot){this.dataset.triedRoot='1';this.src='food.jpg';}else{this.style.display='none';}">
+                    <div class="sig-monogram-badge">🍰</div>
+                </div>
+                <h3 data-en="FOOD PHOTOGRAPHY" data-bm="FOTOGRAFI MAKANAN">FOOD PHOTOGRAPHY</h3>
+                <p data-en="Capturing aesthetic café dishes, sweet desserts, and delicious food moments through my lens."
+                   data-bm="Merakam hidangan kafe yang estetik, pencuci mulut, dan momen makanan menarik melalui lensa kamera.">
+                    Capturing aesthetic café dishes, sweet desserts, and delicious food moments through my lens.
+                </p>
+                <span class="sig-tag">INTEREST 02 →</span>
+            </div>
+
+            <!-- Card 03 -->
+            <div class="sig-card">
+                <div class="sig-card-art" onclick="triggerUpload('interestKdrama')" title="Click to upload kdrma.jpg">
+                    <input type="file" id="file_interestKdrama" accept="image/*" class="hidden-input" onchange="handleUpload(event, 'interestKdrama')">
+                    <img id="img_interestKdrama" src="images/kdrma.jpg" alt="Watching K-Dramas"
+                         onerror="if(!this.dataset.triedRoot){this.dataset.triedRoot='1';this.src='kdrma.jpg';}else{this.style.display='none';}">
+                    <div class="sig-monogram-badge">🎞️</div>
+                </div>
+                <h3 data-en="WATCHING K-DRAMAS" data-bm="MENONTON K-DRAMA">WATCHING K-DRAMAS</h3>
+                <p data-en="Unwinding during free time with heartwarming Korean dramas, ost soundtracks, and memorable storylines."
+                   data-bm="Meluangkan masa lapang menonton K-Drama menyentuh hati, runut bunyi menarik, dan jalan cerita berkesan.">
+                    Unwinding during free time with heartwarming Korean dramas, ost soundtracks, and memorable storylines.
+                </p>
+                <span class="sig-tag">INTEREST 03 →</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FAVOURITE THINGS ACCENT RIBBON -->
+    <div class="favourites-ribbon">
+        <div class="ribbon-inner">
+            <div class="ribbon-item">
+                <div class="big-serif">Strawberry Matcha Latte</div>
+                <div class="sub-caps" data-en="FAVOURITE DRINK" data-bm="MINUMAN KEGEMARAN">FAVOURITE DRINK</div>
+            </div>
+
+            <div class="ribbon-item">
+                <div class="big-serif">Soft Blue, Cream &amp; White</div>
+                <div class="sub-caps" data-en="FAVOURITE COLOURS" data-bm="WARNA KEGEMARAN">FAVOURITE COLOURS</div>
+                <div class="color-swatches" title="Soft Blue, Cream & White">
+                    <span class="swatch-dot swatch-blue"></span>
+                    <span class="swatch-dot swatch-cream"></span>
+                    <span class="swatch-dot swatch-white"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. UNORDERED LIST (<ul>) & ORDERED LIST (<ol>) -->
+    <section class="lists-rubric-section">
+        <div class="editorial-section-title">
+            <h2><span data-en="Fun Facts &" data-bm="Fakta Menarik &">Fun Facts &amp;</span> <em data-en="Goals" data-bm="Matlamat">Goals</em></h2>
+        </div>
+
+        <div class="lists-grid-2">
+            <!-- UNORDERED LIST -->
+            <div class="editorial-list-card">
+                <h3 data-en="FUN FACTS ABOUT ME" data-bm="FAKTA MENARIK TENTANG SAYA">FUN FACTS ABOUT ME</h3>
+                <ul class="styled-ul">
+                    <li data-en="I love sipping matcha every time I go out! A little matcha treat always makes my day better."
+                        data-bm="Saya suka menikmati matcha setiap kali keluar! Secawan matcha sentiasa menceriakan hari saya.">
+                        I love sipping matcha every time I go out! A little matcha treat always makes my day better.
+                    </li>
+                    <li data-en="I love collecting aesthetic café photos and digital memories."
+                        data-bm="Saya gemar mengumpul gambar kafe estetik dan kenangan digital.">
+                        I love collecting aesthetic café photos and digital memories.
+                    </li>
+                    <li data-en="Soft blue, cream, and white are my ultimate comfort colours."
+                        data-bm="Biru lembut, krim, dan putih ialah warna ketenangan pilihan saya.">
+                        Soft blue, cream, and white are my ultimate comfort colours.
+                    </li>
+                    <li data-en="Listening to calm playlists helps me stay focused during assignments."
+                        data-bm="Mendengar senarai lagu tenang membantu saya fokus menyiapkan tugasan.">
+                        Listening to calm playlists helps me stay focused during assignments.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- ORDERED LIST -->
+            <div class="editorial-list-card">
+                <h3 data-en="MY TOP 4 ACADEMIC & LIFE GOALS" data-bm="4 MATLAMAT UTAMA AKADEMIK & HIDUP">MY TOP 4 ACADEMIC &amp; LIFE GOALS</h3>
+                <ol class="styled-ol">
+                    <li>
+                        <strong class="goal-title" data-en="Graduate with ANC" data-bm="Bergraduasi dengan ANC">Graduate with ANC</strong>
+                        <span class="goal-desc"
+                              data-en="Aim to graduate with the Anugerah Naib Canselor (ANC) for both my Diploma and Degree."
+                              data-bm="Berazam untuk bergraduasi dengan Anugerah Naib Canselor (ANC) bagi peringkat Diploma dan Ijazah Sarjana Muda.">
+                            Aim to graduate with the Anugerah Naib Canselor (ANC) for both my Diploma and Degree.
+                        </span>
+                    </li>
+                    <li>
+                        <strong class="goal-title" data-en="Make My Parents Proud" data-bm="Membanggakan Ibu Bapa">Make My Parents Proud</strong>
+                        <span class="goal-desc"
+                              data-en="Work hard to achieve my goals and make my parents proud of what I accomplish."
+                              data-bm="Berusaha bersungguh-sungguh mencapai matlamat dan membanggakan ibu bapa dengan kejayaan saya.">
+                            Work hard to achieve my goals and make my parents proud of what I accomplish.
+                        </span>
+                    </li>
+                    <li>
+                        <strong class="goal-title" data-en="Build a Better Career Future" data-bm="Membina Masa Depan Kerjaya Lebih Baik">Build a Better Career Future</strong>
+                        <span class="goal-desc"
+                              data-en="Develop a successful career, gain valuable experience and create a better future for myself."
+                              data-bm="Membina kerjaya yang berjaya, menimba pengalaman berharga dan mencipta masa depan yang lebih baik untuk diri sendiri.">
+                            Develop a successful career, gain valuable experience and create a better future for myself.
+                        </span>
+                    </li>
+                    <li>
+                        <strong class="goal-title" data-en="Keep Improving Myself" data-bm="Terus Memperbaiki Diri">Keep Improving Myself</strong>
+                        <span class="goal-desc"
+                              data-en="Continuously enhance my skills, abilities and confidence while being open to learning new things."
+                              data-bm="Sentiasa meningkatkan kemahiran, kebolehan dan keyakinan diri di samping terbuka mempelajari perkara baharu.">
+                            Continuously enhance my skills, abilities and confidence while being open to learning new things.
+                        </span>
+                    </li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. SPOTIFY FAVOURITE SONG EDITORIAL SPLIT -->
+    <section class="spotify-editorial-section" id="favourite-song">
+        <div class="spotify-copy">
+            <span class="kicker" data-en="THE SOUNDTRACK OF TIYA —" data-bm="LAGU PILIHAN TIYA —">THE SOUNDTRACK OF TIYA —</span>
+            <h2>
+                <span data-en="My Favourite" data-bm="Lagu">My Favourite</span>
+                <em data-en="Song." data-bm="Kegemaran.">Song.</em>
+            </h2>
+            <p data-en="Music is one of my favourite ways to relax and reflect. Press play on the Spotify player beside to listen to the track that always brings me peace and inspiration."
+               data-bm="Muzik merupakan salah satu cara kegemaran saya untuk menenangkan fikiran. Tekan main pada pemain Spotify di sebelah untuk mendengar lagu yang sentiasa memberi ketenangan dan inspirasi kepada saya.">
+                Music is one of my favourite ways to relax and reflect. Press play on the Spotify player beside to listen to the track that always brings me peace and inspiration.
+            </p>
+            <a href="education.html" class="btn-editorial-solid" data-en="Next: Education →" data-bm="Seterusnya: Pendidikan →">Next: Education →</a>
+        </div>
+
+        <div class="spotify-frame-shell">
+            <iframe class="spotify-iframe" data-testid="embed-iframe" src="https://open.spotify.com/embed/track/5RfKQvcih8HjyRWkqOZNQ4?utm_source=generator&si=27dd801e4b47476c" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER -->
+    <footer>
+        <div class="footer-wrap">
+            <div>
+                <div class="footer-brand">Tiya's Little Space • Nur Fatiha</div>
+                <div class="footer-sitemap">
+                    <span>SITE MAP:</span>
+                    <a href="index.html">HOME</a> <span>·</span>
+                    <a href="about.html">ABOUT</a> <span>·</span>
+                    <a href="education.html">EDUCATION</a> <span>·</span>
+                    <a href="experience.html">EXPERIENCE</a> <span>·</span>
+                    <a href="family.html">FAMILY</a> <span>·</span>
+                    <a href="gallery.html">GALLERY</a> <span>·</span>
+                    <a href="contact.html">CONTACT</a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <div>IMD 318 • Personal Website Project</div>
+                <div>Created: 30th November 2026 • Last Updated: 30th November 2026</div>
+                <div class="footer-copyright">&copy; 2026 Nur Fatiha Binti Mohamad Hassan</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function getOrdinalSuffix(day) {
+            if (day > 3 && day < 21) return 'TH';
+            switch (day % 10) {
+                case 1: return 'ST';
+                case 2: return 'ND';
+                case 3: return 'RD';
+                default: return 'TH';
+            }
+        }
+
+        function updateLiveClock() {
+            const el = document.getElementById('liveDateTime');
+            if (!el) return;
+            const now = new Date();
+            const days = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
+            const months = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+            const dayNum = now.getDate();
+            const datePart = `${days[now.getDay()]}, ${dayNum}${getOrdinalSuffix(dayNum)} ${months[now.getMonth()]} ${now.getFullYear()}`;
+            const timePart = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true });
+            el.textContent = `${datePart} • ${timePart}`;
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        function searchPortfolio(e) {
+            e.preventDefault();
+            const q = document.getElementById('portfolioSearchInput').value.trim().toLowerCase();
+            if (!q) return;
+            if (q.includes('home') || q.includes('utama')) window.location.href = 'index.html';
+            else if (q.includes('about') || q.includes('biodata') || q.includes('tentang')) window.location.href = 'about.html';
+            else if (q.includes('edu') || q.includes('uitm') || q.includes('dean') || q.includes('sekolah')) window.location.href = 'education.html';
+            else if (q.includes('exp') || q.includes('pengalaman') || q.includes('intern')) window.location.href = 'experience.html';
+            else if (q.includes('fam') || q.includes('keluarga')) window.location.href = 'family.html';
+            else if (q.includes('gal') || q.includes('gambar') || q.includes('photo')) window.location.href = 'gallery.html';
+            else if (q.includes('con') || q.includes('hubungi') || q.includes('email')) window.location.href = 'contact.html';
+            else if (window.find) window.find(q);
+        }
+
+        function switchLang(lang) {
+            try { localStorage.setItem('tiya_lang', lang); } catch (e) {}
+            document.getElementById('btnLangEN')?.classList.toggle('active', lang === 'EN');
+            document.getElementById('btnLangBM')?.classList.toggle('active', lang === 'BM');
+            document.querySelectorAll('[data-en][data-bm]').forEach(el => {
+                el.textContent = lang === 'BM' ? el.getAttribute('data-bm') : el.getAttribute('data-en');
+            });
+        }
+        let savedLang = 'EN';
+        try { savedLang = localStorage.getItem('tiya_lang') || 'EN'; } catch (e) {}
+        switchLang(savedLang);
+
+        function triggerUpload(slot) {
+            const inp = document.getElementById('file_' + slot);
+            if (inp) inp.click();
+        }
+
+        function handleUpload(e, slot) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+                const img = document.getElementById('img_' + slot);
+                if (img) {
+                    img.src = ev.target.result;
+                    img.style.display = 'block';
+                }
+                try { localStorage.setItem('tiya_about_v4_' + slot, ev.target.result); } catch (err) {}
+            };
+            reader.readAsDataURL(file);
+        }
+
+        ['aboutOval', 'interestMusic', 'interestFood', 'interestKdrama'].forEach(slot => {
+            let saved = null;
+            try { saved = localStorage.getItem('tiya_about_v4_' + slot); } catch (e) {}
+            const img = document.getElementById('img_' + slot);
+            if (img && saved) {
+                img.src = saved;
+                img.style.display = 'block';
+            }
+        });
+    </script>
+
+</body>
+</html>

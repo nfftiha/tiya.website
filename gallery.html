@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Nur Fatiha Binti Mohamad Hassan">
+    <meta name="description" content="Our Little Memories ♡ — Friendship Scrapbook, Video Vlogs, Dedicated Song & Personal Letter by Nur Fatiha Binti Mohamad Hassan.">
+    <title>Our Little Memories ♡ | Tiya's Little Space</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="gallery-page">
+
+    <!-- RICH DREAMY FLOATING ANIMATIONS (GENERATED DYNAMICALLY IN CREAM & IVORY) -->
+    <div class="dreamy-sky-layer" id="dreamySkyLayer" aria-hidden="true"></div>
+
+    <!-- 0. TOP UTILITY STRIP & NAVIGATION -->
+    <header>
+        <div class="top-utility-strip">
+            <div class="utility-inner">
+                <div class="clock-pill">
+                    <span class="clock-dot"></span>
+                    <span id="liveDateTime">MON, 30TH NOV 2026 • 11:22:00 PM</span>
+                </div>
+
+                <div class="lang-toggle">
+                    <button type="button" id="btnLangEN" class="active" onclick="switchLang('EN')">EN</button>
+                    <button type="button" id="btnLangBM" onclick="switchLang('BM')">BM</button>
+                </div>
+            </div>
+        </div>
+
+        <nav class="navbar-container" aria-label="Main Navigation">
+            <a href="index.html" class="brand-logo">
+                <span class="script">Tiya's</span>
+                <span class="sub-label" data-en="Little Space • Gallery" data-bm="Ruang Kecil • Galeri">Little Space • Gallery</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" data-en="Home" data-bm="Utama">Home</a></li>
+                <li><a href="about.html" data-en="About" data-bm="Biodata">About</a></li>
+                <li><a href="education.html" data-en="Education" data-bm="Pendidikan">Education</a></li>
+                <li><a href="experience.html" data-en="Experience" data-bm="Pengalaman">Experience</a></li>
+                <li><a href="family.html" data-en="Family" data-bm="Keluarga">Family</a></li>
+                <li><a href="gallery.html" class="active" data-en="Gallery" data-bm="Galeri">Gallery</a></li>
+                <li><a href="contact.html" data-en="Contact" data-bm="Hubungi">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. MIDNIGHT BLUE HERO + CREAM POLAROID COLLAGE (friends01 & friends02) -->
+        <section class="midnight-hero-band">
+            <div class="hero-grid">
+                <div>
+                    <span class="cream-pill-badge" data-en="✦ Friendship Scrapbook • 10 Snapshots & 2 Vlogs" data-bm="✦ Buku Skrap Persahabatan • 10 Gambar & 2 Vlog">✦ Friendship Scrapbook • 10 Snapshots &amp; 2 Vlogs</span>
+                    <h1 class="hero-title">
+                        <span class="script-word" data-en="Our Little" data-bm="Kenangan Kecil">Our Little</span>
+                        <span data-en="Memories ♡" data-bm="Kita ♡">Memories ♡</span>
+                    </h1>
+                    <p class="hero-lead"
+                       data-en="A digital scrapbook dedicated to the laughter, spontaneous hangouts, and cherished friendships that make everyday life feel warmer and brighter."
+                       data-bm="Buku skrap digital yang didedikasikan khas buat gelak tawa, pertemuan spontan, dan persahabatan bermakna yang menjadikan hari-hari biasa terasa lebih ceria.">
+                        A digital scrapbook dedicated to the laughter, spontaneous hangouts, and cherished friendships that make everyday life feel warmer and brighter.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#polaroid-wall" class="btn-cream-solid" data-en="View Polaroid Wall ↓" data-bm="Lihat Dinding Polaroid ↓">View Polaroid Wall ↓</a>
+                        <a href="#video-vlogs-section" class="btn-cream-outline" data-en="🎬 Video Memories" data-bm="🎬 Memori Video">🎬 Video Memories</a>
+                        <a href="#our-song-section" class="btn-cream-outline" data-en="♫ Dedicated Song" data-bm="♫ Lagu Khas Kita">♫ Dedicated Song</a>
+                        <a href="#envelope-letter-section" class="btn-cream-outline" data-en="♡ Read Letter" data-bm="♡ Baca Surat">♡ Read Letter</a>
+                    </div>
+                </div>
+
+                <!-- Overlapping Cream Polaroids (friends01 & friends02) -->
+                <div class="polaroid-stack-stage">
+                    <div class="stack-polaroid card-left" onclick="openLightbox('friends01.jpg', 'Memory 01 • Our Little Memories ♡')">
+                        <div class="washi-tape"></div>
+                        <img src="friends01.jpg" alt="Friendship Memory 01"
+                             onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/friends01.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/friends01.jpg';}">
+                        <span data-en="JSI1105B ♡" data-bm="JSI1105B ♡">JSI1105B ♡</span>
+                    </div>
+
+                    <div class="stack-polaroid card-right" onclick="openLightbox('friends02.jpg', 'Memory 02 • Sweetest Days Together ✧')">
+                        <div class="washi-tape"></div>
+                        <img src="friends02.jpg" alt="Friendship Memory 02"
+                             onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/friends02.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/friends02.jpg';}">
+                        <span data-en="Memory 02 ✧" data-bm="Kenangan 02 ✧">Memory 02 ✧</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. WARM CREAM BAND: DEDICATED SPOTIFY MUSIC + POLAROID WALL + VIDEO VLOGS -->
+        <section class="cream-scrapbook-band">
+            <!-- Dedicated Spotify Music Card -->
+            <div class="spotify-card-shell" id="our-song-section">
+                <div class="spotify-text-side">
+                    <span class="mini-tag" data-en="♫ Friendship Soundtrack" data-bm="♫ Lagu Tema Persahabatan">♫ Friendship Soundtrack</span>
+                    <h2>Dedicated this Song for Us ♡</h2>
+                    <p>Because some songs just remind me of the people who make life a little sweeter.</p>
+                    <div class="music-note-pill" data-en="✨ Press play while browsing our memories" data-bm="✨ Tekan main sambil melihat kenangan kita">✨ Press play while browsing our memories</div>
+                </div>
+
+                <div class="spotify-iframe-holder">
+                    <iframe class="gallery-spotify-iframe" data-testid="embed-iframe" src="https://open.spotify.com/embed/track/6Hdc3IQeyCxG5d14uAcwQW?utm_source=generator&si=0619112f48f44599" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <!-- Scrapbook Polaroid Wall (friends03.jpg – friends10.jpg) -->
+            <div class="wall-container" id="polaroid-wall">
+                <div class="wall-header-center">
+                    <span data-en="✿ CAPTURED CHAPTERS" data-bm="✿ BAB KENANGAN TERINDAH">✿ CAPTURED CHAPTERS</span>
+                    <h2><em data-en="Moments" data-bm="Detik">Moments</em> <span data-en="We Keep Forever" data-bm="Yang Kita Simpan Selamanya">We Keep Forever</span></h2>
+                    <p data-en="Click on any polaroid snapshot to view full size" data-bm="Klik mana-mana gambar polaroid untuk paparan penuh">Click on any polaroid snapshot to view full size</p>
+                </div>
+
+                <div class="polaroid-wall-grid">
+                    <!-- friends03.jpg -->
+                    <div class="scrapbook-polaroid" onclick="openLightbox('friends03.jpg', 'Memory 03 • Endless Laughter ♡')">
+                        <div class="washi-tape"></div>
+                        <div class="scrapbook-photo-box">
+                            <img src="friends03.jpg" alt="Friendship Memory 03"
+                                 onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/friends03.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/friends03.jpg';}">
+                        </div>
+                        <div class="scrapbook-caption">
+                            <strong data-en="Memory 03" data-bm="Kenangan 03">Memory 03</strong>
+                            <span data-en="Endless Laughter ♡" data-bm="Gelak Tawa Tanpa Henti ♡">Endless Laughter ♡</span>
+                        </div>
+                    </div>
+
+                    <!-- friends04.jpg -->
+                    <div class="scrapbook-polaroid" onclick="openLightbox('friends04.jpg', 'Memory 04 • Melaka Photobooth ✧')">
+                        <div class="washi-tape"></div>
+                        <div class="scrapbook-photo-box">
+                            <img src="friends04.jpg" alt="Friendship Memory 04"
+                                 onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/friends04.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/friends04.jpg';}">
+                        </div>
+                        <div class="scrapbook-caption">
+                            <strong data-en="Memory 04" data-bm="Kenangan 04">Memory 04</strong>
+                            <span data-en="Melaka's Photobooth ✧" data-bm="Gambar di Melaka ✧">Melaka's Photobooth ✧</span>
+                        </div>
+                    </div>
+
+                    <!-- friends05.jpg -->
+                    <div class="scrapbook-polaroid" onclick="openLightbox('friends05.jpg', 'Memory 05 • Dean\'s List Day ✿')">
+                        <div class="washi-tape"></div>
+                        <div class="scrapbook-photo-box">
+                            <img src="friends05.jpg" alt="Friendship Memory 05"
+                                 onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/friends05.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/friends05.jpg';}">
+                        </div>
+                        <div class="scrapbook-caption">
+                            <strong data-en="Memory 05" data-bm="Kenangan 05">Memory 05</strong>
+                            <span data-en="Dean's List Day ✿" data-bm="Majlis Dekan ✿">Dean's List Day ✿</span>
+                        </div>
+                    </div>
+
+                    <!-- friends06.jpg -->
+                    <div class="scrapbook-polaroid" onclick="openLightbox('friends06.jpg', 'Memory 06 • High School Friends ✨')">
+                        <div class="washi-tape"></div>
+                        <div class="scrapbook-photo-box">
+                            <img src="friends06.jpg" alt="Friendship Memory 06"
+                                 onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/friends06.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/friends06.jpg';}">
+                        </div>
+                        <div class="scrapbook-caption">
+                            <strong data-en="Memory 06" data-bm="Kenangan 06">Memory 06</strong>
+                            <span data-en="High School Friends ✨" data-bm="Rakan Sekolah Menengah ✨">High School Friends ✨</span>
+                        </div>
+                    </div>
+
+                    <!-- friends07.jpg -->
+                    <div class="scrapbook-polaroid" onclick="openLightbox('friends07.jpg', 'Memory 07 • Pure Happiness ♡')">
+                        <div class="washi-tape"></div>
+                        <div class="scrapbook-photo-box">
+                            <img src="friends07.jpg" alt="Friendship Memory 07"
+                                 onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/friends07.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/friends07.jpg';}">
+                        </div>
+                        <div class="scrapbook-caption">
+                            <strong data-en="Memory 07" data-bm="Kenangan 07">Memory 07</strong>
+                            <span data-en="Pure Happiness ♡" data-bm="Kebahagiaan Tulen ♡">Pure Happiness ♡</span>
+                        </div>
+                    </div>
+
+                    <!-- friends08.jpg -->
+                    <div class="scrapbook-polaroid" onclick="openLightbox('friends08.jpg', 'Memory 08 • Cherished Days 🎀')">
+                        <div class="washi-tape"></div>
+                        <div class="scrapbook-photo-box">
+                            <img src="friends08.jpg" alt="Friendship Memory 08"
+                                 onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/friends08.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/friends08.jpg';}">
+                        </div>
+                        <div class="scrapbook-caption">
+                            <strong data-en="Memory 08" data-bm="Kenangan 08">Memory 08</strong>
+                            <span data-en="Cherished Days 🎀" data-bm="Hari-Hari Terindah 🎀">Cherished Days 🎀</span>
+                        </div>
+                    </div>
+
+                    <!-- friends09.jpg -->
+                    <div class="scrapbook-polaroid" onclick="openLightbox('friends09.jpg', 'Memory 09 • Sweet Smiles ✧')">
+                        <div class="washi-tape"></div>
+                        <div class="scrapbook-photo-box">
+                            <img src="friends09.jpg" alt="Friendship Memory 09"
+                                 onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/friends09.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/friends09.jpg';}">
+                        </div>
+                        <div class="scrapbook-caption">
+                            <strong data-en="Memory 09" data-bm="Kenangan 09">Memory 09</strong>
+                            <span data-en="Sweet Smiles ✧" data-bm="Senyuman Manis ✧">Sweet Smiles ✧</span>
+                        </div>
+                    </div>
+
+                    <!-- friends10.jpg -->
+                    <div class="scrapbook-polaroid" onclick="openLightbox('friends10.jpg', 'Memory 10 • Forever Grateful ♡')">
+                        <div class="washi-tape"></div>
+                        <div class="scrapbook-photo-box">
+                            <img src="friends10.jpg" alt="Friendship Memory 10"
+                                 onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/friends10.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/friends10.jpg';}">
+                        </div>
+                        <div class="scrapbook-caption">
+                            <strong data-en="Memory 10" data-bm="Kenangan 10">Memory 10</strong>
+                            <span data-en="Forever Grateful ♡" data-bm="Bersyukur Selamanya ♡">Forever Grateful ♡</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VIDEO MEMORIES SECTION (melakavlog.mp4 & diplominion.mp4) -->
+            <div class="video-memories-wrapper" id="video-vlogs-section">
+                <div class="wall-header-center">
+                    <span data-en="🎬 MOVING MEMORIES • VIDEO REELS" data-bm="🎬 MEMORI BERGERAK • VIDEO KENANGAN">🎬 MOVING MEMORIES • VIDEO REELS</span>
+                    <h2><em data-en="Little Clips" data-bm="Klip Kenangan">Little Clips</em> <span data-en="& Trip Vlogs ♡" data-bm="& Vlog Perjalanan ♡">&amp; Trip Vlogs ♡</span></h2>
+                    <p data-en="Short video highlights from our Melaka getaway and diploma days together" data-bm="Sorotan video ringkas percutian ke Melaka dan kenangan zaman diploma bersama">Short video highlights from our Melaka getaway and diploma days together</p>
+                </div>
+
+                <div class="video-dual-grid">
+                    <!-- Video 1: melakavlog.mp4 -->
+                    <article class="video-bento-item">
+                        <div class="video-player-box">
+                            <video controls preload="metadata" playsinline>
+                                <source src="media/melakavlog.mp4" type="video/mp4">
+                                <source src="melakavlog.mp4" type="video/mp4">
+                                Your browser does not support the HTML5 video tag.
+                            </video>
+                        </div>
+                        <span class="video-item-badge" data-en="01 • Trip Vlog" data-bm="01 • Vlog Percutian">01 • Trip Vlog</span>
+                        <h3 data-en="Melaka Getaway Vlog ✧" data-bm="Vlog Percutian Melaka ✧">Melaka Getaway Vlog ✧</h3>
+                        <p data-en="Capturing our fun moments, street walks, and spontaneous laughter during our memorable trip to Melaka together."
+                           data-bm="Merakam detik ceria, jalan-jalan santai, dan gelak tawa spontan sepanjang perjalanan bermakna kami ke Melaka bersama.">
+                            Capturing our fun moments, street walks, and spontaneous laughter during our memorable trip to Melaka together.
+                        </p>
+                        <span class="video-file-tag">🎞️ melakavlog.mp4</span>
+                    </article>
+
+                    <!-- Video 2: diplominion.mp4 -->
+                    <article class="video-bento-item">
+                        <div class="video-player-box">
+                            <video controls preload="metadata" playsinline>
+                                <source src="media/diplominion.mp4" type="video/mp4">
+                                <source src="diplominion.mp4" type="video/mp4">
+                                Your browser does not support the HTML5 video tag.
+                            </video>
+                        </div>
+                        <span class="video-item-badge" data-en="02 • Campus Memories" data-bm="02 • Kenangan Kampus">02 • Campus Memories</span>
+                        <h3 data-en="Diplominion Chronicles ♡" data-bm="Kisah Diplominion ♡">Diplominion Chronicles ♡</h3>
+                        <p data-en="A compilation of sweet, chaotic, and unforgettable moments with my favourite diploma friends at UiTM."
+                           data-bm="Himpunan detik manis, riuh-rendah, dan kenangan yang tidak dapat dilupakan bersama rakan-rakan diploma kesayangan di UiTM.">
+                            A compilation of sweet, chaotic, and unforgettable moments with my favourite diploma friends at UiTM.
+                        </p>
+                        <span class="video-file-tag">🎞️ diplominion.mp4</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. MIDNIGHT BLUE BAND: INTERACTIVE FRIENDSHIP ENVELOPE WITH HEART SEAL -->
+        <section class="envelope-midnight-band" id="envelope-letter-section">
+            <div class="envelope-title-box">
+                <span data-en="♡ Sealed With Love" data-bm="♡ Termeterai Dengan Kasih">♡ Sealed With Love</span>
+                <h2 data-en="A Little Note for My Favourite People" data-bm="Nota Kecil Buat Insan Kesayangan Saya">A Little Note for My Favourite People</h2>
+                <p data-en="Click the heart seal to open or close the envelope" data-bm="Klik mohor hati untuk membuka atau menutup sampul surat">Click the heart seal to open or close the envelope</p>
+            </div>
+
+            <div class="envelope-interactive-wrapper">
+                <!-- Tiny floating cream hearts when opened -->
+                <div class="open-hearts-layer" id="openHeartsLayer" aria-hidden="true"></div>
+
+                <div class="coquette-envelope" id="coquetteEnvelope" onclick="toggleCoquetteEnvelope()" role="button" tabindex="0" aria-expanded="false" aria-label="Open friendship envelope">
+                    <div class="envelope-shell">
+                        <div class="envelope-flap-top"></div>
+
+                        <!-- Midnight Blue Heart-Shaped Seal -->
+                        <div class="cute-heart-seal">
+                            <svg viewBox="0 0 32 29.6" aria-hidden="true">
+                                <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+                            </svg>
+                            <span data-en="Open" data-bm="Buka">Open</span>
+                        </div>
+
+                        <!-- Front Label When Closed -->
+                        <div class="envelope-front-label">
+                            <h3>To my favourite people ♡</h3>
+                            <span data-en="Tap the heart seal to read ✉" data-bm="Tekan mohor hati untuk baca ✉">Tap the heart seal to read ✉</span>
+                        </div>
+
+                        <!-- Revealed Friendship Letter -->
+                        <div class="revealed-letter-card" onclick="event.stopPropagation()">
+                            <div class="letter-top-meta">
+                                <span>Our Little Memories ♡</span>
+                                <span>Tiya's Little Space</span>
+                            </div>
+
+                            <h4>To my favourite people,</h4>
+
+                            <p>Thank you for existing in my life. Thank you for the laughter, the memories, the little moments and for making ordinary days feel special.</p>
+
+                            <p>I'm truly grateful to have you all in my life. No matter where life takes us, I hope we will always carry these beautiful memories in our hearts.</p>
+
+                            <p>I love you, forever and always. ♡</p>
+
+                            <div class="letter-footer-actions">
+                                <span>With love, Tiya ✦</span>
+                                <button type="button" class="btn-fold-envelope" onclick="closeCoquetteEnvelope(event)" data-en="Close Envelope ✕" data-bm="Tutup Sampul ✕">Close Envelope ✕</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- LIGHTBOX MODAL -->
+    <div class="photo-lightbox" id="photoLightbox" onclick="closeLightbox()">
+        <div class="lightbox-card" onclick="event.stopPropagation()">
+            <img id="lightboxImg" src="" alt="Full Memory Snapshot">
+            <div class="lightbox-bar">
+                <strong id="lightboxTitle">Memory</strong>
+                <button type="button" onclick="closeLightbox()" data-en="Close ✕" data-bm="Tutup ✕">Close ✕</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. CLEAN FOOTER -->
+    <footer>
+        <div class="footer-wrap">
+            <div>
+                <div class="footer-brand">Tiya's Little Space • Nur Fatiha</div>
+                <div class="footer-sitemap">
+                    <span>SITE MAP:</span>
+                    <a href="index.html">HOME</a> <span>·</span>
+                    <a href="about.html">ABOUT</a> <span>·</span>
+                    <a href="education.html">EDUCATION</a> <span>·</span>
+                    <a href="experience.html">EXPERIENCE</a> <span>·</span>
+                    <a href="family.html">FAMILY</a> <span>·</span>
+                    <a href="gallery.html">GALLERY</a> <span>·</span>
+                    <a href="contact.html">CONTACT</a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <div>IMD 318 • Personal Website Project</div>
+                <div>Created: 30th November 2026 • Last Updated: 30th November 2026</div>
+                <div class="footer-copyright">&copy; 2026 Nur Fatiha Binti Mohamad Hassan</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* 1. Generate 22 Cute Floating Charms Across the Screen */
+        (function createDreamyFloaters() {
+            const sky = document.getElementById('dreamySkyLayer');
+            if (!sky) return;
+            const icons = ['♡', '✧', '✨', '🎀', '✿', '⋆'];
+            const tones = ['cream', 'ivory', 'midnight-gold'];
+            const positions = [
+                { top: '10%', left: '4%' },  { top: '14%', left: '92%' },
+                { top: '20%', left: '48%' }, { top: '25%', left: '14%' },
+                { top: '28%', left: '84%' }, { top: '35%', left: '6%' },
+                { top: '38%', left: '94%' }, { top: '44%', left: '26%' },
+                { top: '48%', left: '74%' }, { top: '53%', left: '3%' },
+                { top: '56%', left: '91%' }, { top: '61%', left: '18%' },
+                { top: '65%', left: '82%' }, { top: '70%', left: '7%' },
+                { top: '73%', left: '95%' }, { top: '78%', left: '32%' },
+                { top: '81%', left: '68%' }, { top: '85%', left: '5%' },
+                { top: '88%', left: '89%' }, { top: '92%', left: '22%' },
+                { top: '94%', left: '78%' }, { top: '16%', left: '66%' }
+            ];
+
+            positions.forEach((pos, idx) => {
+                const el = document.createElement('span');
+                el.className = 'float-charm ' + tones[idx % tones.length];
+                el.textContent = icons[idx % icons.length];
+                el.style.top = pos.top;
+                el.style.left = pos.left;
+                el.style.fontSize = (0.85 + (idx % 4) * 0.16) + 'rem';
+                el.style.setProperty('--dur', (11 + (idx % 6) * 1.6) + 's');
+                el.style.setProperty('--delay', (idx * 0.45) + 's');
+                el.style.setProperty('--sway', (idx % 2 === 0 ? 18 : -18) + 'px');
+                sky.appendChild(el);
+            });
+        })();
+
+        /* 2. Live Clock */
+        function getOrdinalSuffix(day) {
+            if (day > 3 && day < 21) return 'TH';
+            switch (day % 10) {
+                case 1: return 'ST';
+                case 2: return 'ND';
+                case 3: return 'RD';
+                default: return 'TH';
+            }
+        }
+
+        function updateLiveClock() {
+            const el = document.getElementById('liveDateTime');
+            if (!el) return;
+            const now = new Date();
+            const days = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
+            const months = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+            const dayNum = now.getDate();
+            const datePart = `${days[now.getDay()]}, ${dayNum}${getOrdinalSuffix(dayNum)} ${months[now.getMonth()]} ${now.getFullYear()}`;
+            const timePart = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true });
+            el.textContent = `${datePart} • ${timePart}`;
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        /* 3. EN / BM Language Switcher (Works on both HTTP and local file://) */
+        function switchLang(lang) {
+            try {
+                localStorage.setItem('tiya_lang', lang);
+            } catch (e) {}
+
+            document.documentElement.lang = (lang === 'BM') ? 'ms' : 'en';
+
+            const btnEN = document.getElementById('btnLangEN');
+            const btnBM = document.getElementById('btnLangBM');
+            if (btnEN) btnEN.classList.toggle('active', lang === 'EN');
+            if (btnBM) btnBM.classList.toggle('active', lang === 'BM');
+
+            document.querySelectorAll('[data-en][data-bm]').forEach(function(el) {
+                el.textContent = (lang === 'BM') ? el.getAttribute('data-bm') : el.getAttribute('data-en');
+            });
+        }
+
+        (function initSavedLanguage() {
+            let saved = 'EN';
+            try {
+                saved = localStorage.getItem('tiya_lang') || 'EN';
+            } catch (e) {}
+            switchLang(saved);
+        })();
+
+        /* 4. Tiny floating cream & white hearts when envelope opens */
+        function releaseOpenHearts() {
+            const layer = document.getElementById('openHeartsLayer');
+            if (!layer) return;
+            const charms = ['♡', '♥', '✧', '✿', '✦', '🎀'];
+            for (let i = 0; i < 18; i++) {
+                const h = document.createElement('span');
+                h.className = 'pop-heart';
+                h.textContent = charms[i % charms.length];
+                h.style.left = (12 + Math.random() * 76) + '%';
+                h.style.animationDelay = (Math.random() * 0.6) + 's';
+                h.style.setProperty('--dx', ((Math.random() - 0.5) * 100) + 'px');
+                h.style.color = i % 2 === 0 ? '#F3EAD9' : '#FFFFFF';
+                layer.appendChild(h);
+                setTimeout(() => h.remove(), 3200);
+            }
+        }
+
+        function toggleCoquetteEnvelope() {
+            const env = document.getElementById('coquetteEnvelope');
+            if (!env) return;
+            const opened = env.classList.toggle('opened');
+            env.setAttribute('aria-expanded', opened ? 'true' : 'false');
+            if (opened) {
+                releaseOpenHearts();
+            }
+        }
+
+        function closeCoquetteEnvelope(e) {
+            if (e) e.stopPropagation();
+            const env = document.getElementById('coquetteEnvelope');
+            if (!env) return;
+            env.classList.remove('opened');
+            env.setAttribute('aria-expanded', 'false');
+        }
+
+        document.getElementById('coquetteEnvelope')?.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                toggleCoquetteEnvelope();
+            }
+        });
+
+        /* 5. Lightbox */
+        function openLightbox(src, title) {
+            const lb = document.getElementById('photoLightbox');
+            const img = document.getElementById('lightboxImg');
+            const cap = document.getElementById('lightboxTitle');
+            if (!lb || !img) return;
+            img.src = src;
+            img.onerror = function() {
+                if (this.dataset.t === '1') {
+                    this.dataset.t = '2';
+                    this.src = 'images/' + src;
+                } else if (!this.dataset.t) {
+                    this.dataset.t = '1';
+                    this.src = 'media/' + src;
+                }
+            };
+            if (cap) cap.textContent = title;
+            lb.classList.add('active');
+        }
+
+        function closeLightbox() {
+            document.getElementById('photoLightbox')?.classList.remove('active');
+        }
+    </script>
+
+</body>
+</html>

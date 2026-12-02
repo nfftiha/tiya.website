@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Nur Fatiha">
+    <meta name="description" content="Tiya's Little Space — Personal Website & Academic Portfolio of Nur Fatiha (IM110, UiTM Segamat).">
+    <title>Tiya's Little Space | Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+
+    <!-- 3D BLUE & CREAM STARDUST CANVAS -->
+    <canvas id="bg3DCanvas"></canvas>
+
+    <!-- 0. TOP UTILITY BAR -->
+    <div class="top-utility-strip">
+        <div class="utility-inner">
+            <div class="clock-pill">
+                <span class="clock-dot"></span>
+                <span id="liveDateTime">MON, 30TH NOV 2026 • 12:07:00 AM</span>
+            </div>
+
+            <form class="search-pill" onsubmit="searchPortfolio(event)">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="portfolioSearchInput" placeholder="Search portfolio...">
+            </form>
+
+            <div class="lang-toggle">
+                <button type="button" id="btnLangEN" class="active" onclick="switchLang('EN')">EN</button>
+                <button type="button" id="btnLangBM" onclick="switchLang('BM')">BM</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. HEADER NAVIGATION -->
+    <header>
+        <div class="nav-bar">
+            <a href="index.html" class="brand-mark">
+                <div class="brand-seal">N.F.</div>
+                <span class="brand-text">Tiya's Little Space</span>
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active" data-en="Home" data-bm="Utama">Home</a></li>
+                    <li><a href="about.html" data-en="About Me" data-bm="Tentang Saya">About Me</a></li>
+                    <li><a href="education.html" data-en="Education" data-bm="Pendidikan">Education</a></li>
+                    <li><a href="experience.html" data-en="Experience" data-bm="Pengalaman">Experience</a></li>
+                    <li><a href="family.html" data-en="Family" data-bm="Keluarga">Family</a></li>
+                    <li><a href="gallery.html" data-en="Gallery" data-bm="Galeri">Gallery</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-bm="Hubungi">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+ 
+    <section class="hero-home">
+        <div>
+            <span class="eyebrow-pill" data-en="✦ IMD 318 • Personal Digital Space" data-bm="✦ IMD 318 • Ruang Digital Peribadi">✦ IMD 318 • Personal Digital Space</span>
+            <h1>
+                <span data-en="Welcome to" data-bm="Selamat Datang ke">Welcome to</span>
+                <em>Tiya's Little Space.</em>
+            </h1>
+            <p class="intro"
+               data-en="Hello and Assalamualaikum! I am Nur Fatiha, a Diploma in Information Management (IM110) student at UiTM Cawangan Johor, Kampus Segamat. This website documents my personal story, academic milestones, experiences, family, and treasured memories."
+               data-bm="Assalamualaikum dan salam sejahtera! Saya Nur Fatiha, pelajar Diploma Pengurusan Maklumat (IM110) di UiTM Cawangan Johor, Kampus Segamat. Laman sesawang ini menghimpunkan kisah peribadi, pencapaian akademik, pengalaman, keluarga, dan kenangan terindah saya.">
+                Hello and Assalamualaikum! I am Nur Fatiha, a Diploma in Information Management (IM110) student at UiTM Cawangan Johor, Kampus Segamat. This website documents my personal story, academic milestones, experiences, family, and treasured memories.
+            </p>
+
+            <div class="hero-cta-row">
+                <a href="about.html" class="btn-primary-cream" data-en="Explore About Me →" data-bm="Kenali Saya →">Explore About Me →</a>
+                <a href="education.html" class="btn-secondary-blue" data-en="Academic Journey" data-bm="Perjalanan Akademik">Academic Journey</a>
+            </div>
+        </div>
+
+        <!-- 3D Floating Portrait Card -->
+        <div class="hero-portrait-wrap">
+            <div class="hero-portrait-card" id="homePortrait3D" onclick="triggerUpload('homeHero')">
+                <button type="button" class="upload-badge-btn" onclick="event.stopPropagation(); triggerUpload('homeHero')">📷 Change Photo</button>
+                <input type="file" id="file_homeHero" accept="image/*" class="hidden-input" onchange="handleUpload(event, 'homeHero')">
+
+                <div class="portrait-well">
+                    <img id="img_homeHero" src="images/tiya.jpg" alt="Nur Fatiha Portrait"
+                         onerror="if(!this.dataset.triedRoot){this.dataset.triedRoot='1';this.src='tiya.jpg';}else{this.style.display='none';}">
+                    <svg viewBox="0 0 380 360" width="100%" height="100%">
+                        <rect width="380" height="360" fill="#0D1E36"/>
+                        <circle cx="190" cy="145" r="56" fill="#173258" stroke="#F4ECE0" stroke-width="1.6"/>
+                        <text x="190" y="153" text-anchor="middle" fill="#FBF7F0" font-family="serif" font-size="24" letter-spacing="3">N.F.</text>
+                        <text x="190" y="245" text-anchor="middle" fill="#FBF7F0" font-family="serif" font-size="16" letter-spacing="3">NUR FATIHA</text>
+                        <text x="190" y="268" text-anchor="middle" fill="#DFC8A6" font-family="sans-serif" font-size="10" letter-spacing="2">PLACE TIYA.JPG IN IMAGES FOLDER</text>
+                    </svg>
+                </div>
+
+                <div class="portrait-footer-strip">
+                    <h3>Nur Fatiha</h3>
+                    <span>UiTM Segamat • IM110</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. CHAPTER DIRECTORY -->
+    <section class="chapters-band">
+        <div class="section-header">
+            <span data-en="Table of Contents" data-bm="Isi Kandungan">Table of Contents</span>
+            <h2 data-en="Explore My Chapters" data-bm="Terokai Bab Kehidupan Saya">Explore My Chapters</h2>
+            <p data-en="Select any section below to navigate through Tiya's Little Space"
+               data-bm="Pilih mana-mana bahagian di bawah untuk menerokai laman ini">
+                Select any section below to navigate through Tiya's Little Space
+            </p>
+        </div>
+
+        <div class="chapters-grid">
+            <a href="about.html" class="chapter-card">
+                <div>
+                    <span class="chap-num">Chapter 01</span>
+                    <h3 data-en="About Me" data-bm="Tentang Saya">About Me</h3>
+                    <p data-en="Discover my personal biodata, personality traits, hobbies, and values that shape who I am."
+                       data-bm="Kenali biodata peribadi, keperibadian, hobi, dan nilai hidup yang membentuk diri saya.">
+                        Discover my personal biodata, personality traits, hobbies, and values that shape who I am.
+                    </p>
+                </div>
+                <span class="chap-arrow" data-en="Read Chapter →" data-bm="Baca Bab →">Read Chapter →</span>
+            </a>
+
+            <a href="education.html" class="chapter-card">
+                <div>
+                    <span class="chap-num">Chapter 02</span>
+                    <h3 data-en="Education" data-bm="Pendidikan">Education</h3>
+                    <p data-en="My academic path from SK Taman Daya 3 and SM Teknik JB to 4× Dean's List at UiTM Segamat."
+                       data-bm="Laluan akademik dari SK Taman Daya 3 dan SM Teknik JB hingga 4× Anugerah Dekan di UiTM Segamat.">
+                        My academic path from SK Taman Daya 3 and SM Teknik JB to 4× Dean's List at UiTM Segamat.
+                    </p>
+                </div>
+                <span class="chap-arrow" data-en="Read Chapter →" data-bm="Baca Bab →">Read Chapter →</span>
+            </a>
+
+            <a href="experience.html" class="chapter-card">
+                <div>
+                    <span class="chap-num">Chapter 03</span>
+                    <h3 data-en="Experience" data-bm="Pengalaman">Experience</h3>
+                    <p data-en="Co-curricular leadership, campus events, teamwork, and practical skills gained along the way."
+                       data-bm="Kepimpinan kokurikulum, program kampus, kerja berpasukan, dan kemahiran praktikal yang dipelajari.">
+                        Co-curricular leadership, campus events, teamwork, and practical skills gained along the way.
+                    </p>
+                </div>
+                <span class="chap-arrow" data-en="Read Chapter →" data-bm="Baca Bab →">Read Chapter →</span>
+            </a>
+
+            <a href="family.html" class="chapter-card">
+                <div>
+                    <span class="chap-num">Chapter 04</span>
+                    <h3 data-en="Family" data-bm="Keluarga">Family</h3>
+                    <p data-en="A tribute to my beloved family members who inspire and support every step of my journey."
+                       data-bm="Penghargaan buat ahli keluarga tercinta yang sentiasa menyokong setiap langkah perjalanan saya.">
+                        A tribute to my beloved family members who inspire and support every step of my journey.
+                    </p>
+                </div>
+                <span class="chap-arrow" data-en="Read Chapter →" data-bm="Baca Bab →">Read Chapter →</span>
+            </a>
+
+            <a href="gallery.html" class="chapter-card">
+                <div>
+                    <span class="chap-num">Chapter 05</span>
+                    <h3 data-en="Gallery" data-bm="Galeri">Gallery</h3>
+                    <p data-en="A visual keepsake of campus life, friendships, family moments, and favorite snapshots."
+                       data-bm="Koleksi visual kehidupan kampus, persahabatan, detik keluarga, dan gambar kenangan.">
+                        A visual keepsake of campus life, friendships, family moments, and favorite snapshots.
+                    </p>
+                </div>
+                <span class="chap-arrow" data-en="Read Chapter →" data-bm="Baca Bab →">Read Chapter →</span>
+            </a>
+
+            <a href="contact.html" class="chapter-card">
+                <div>
+                    <span class="chap-num">Chapter 06</span>
+                    <h3 data-en="Contact" data-bm="Hubungi">Contact</h3>
+                    <p data-en="Get in touch with me via email, social media, or leave a message in my guestbook."
+                       data-bm="Hubungi saya melalui e-mel, media sosial, atau tinggalkan mesej di buku pelawat.">
+                        Get in touch with me via email, social media, or leave a message in my guestbook.
+                    </p>
+                </div>
+                <span class="chap-arrow" data-en="Read Chapter →" data-bm="Baca Bab →">Read Chapter →</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- 4. FOOTER WITH COMPLETE SITE MAP & ORDINAL DATE -->
+    <footer>
+        <div class="footer-wrap">
+            <div>
+                <div class="footer-brand">Tiya's Little Space • Nur Fatiha</div>
+                <div class="footer-sitemap">
+                    <span>SITE MAP:</span>
+                    <a href="index.html">HOME</a> <span>·</span>
+                    <a href="about.html">ABOUT</a> <span>·</span>
+                    <a href="education.html">EDUCATION</a> <span>·</span>
+                    <a href="experience.html">EXPERIENCE</a> <span>·</span>
+                    <a href="family.html">FAMILY</a> <span>·</span>
+                    <a href="gallery.html">GALLERY</a> <span>·</span>
+                    <a href="contact.html">CONTACT</a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <div>IMD 318 • Personal Website Project</div>
+                <div>Created: 30th November 2026 • Last Updated: 30th November 2026</div>
+                <div class="footer-copyright">&copy; 2026 Nur Fatiha Binti Mohamad Hassan</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 1. Live Date (with Ordinal ST/ND/RD/TH) & Clock
+        function getOrdinalSuffix(day) {
+            if (day > 3 && day < 21) return 'TH';
+            switch (day % 10) {
+                case 1: return 'ST';
+                case 2: return 'ND';
+                case 3: return 'RD';
+                default: return 'TH';
+            }
+        }
+
+        function updateLiveClock() {
+            const el = document.getElementById('liveDateTime');
+            if (!el) return;
+            const now = new Date();
+            const days = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
+            const months = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+            const dayNum = now.getDate();
+            const datePart = `${days[now.getDay()]}, ${dayNum}${getOrdinalSuffix(dayNum)} ${months[now.getMonth()]} ${now.getFullYear()}`;
+            const timePart = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true });
+            el.textContent = `${datePart} • ${timePart}`;
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        // 2. Smart Portfolio Search
+        function searchPortfolio(e) {
+            e.preventDefault();
+            const q = document.getElementById('portfolioSearchInput').value.trim().toLowerCase();
+            if (!q) return;
+            if (q.includes('home') || q.includes('utama')) window.location.href = 'index.html';
+            else if (q.includes('about') || q.includes('biodata') || q.includes('tentang')) window.location.href = 'about.html';
+            else if (q.includes('edu') || q.includes('uitm') || q.includes('dean') || q.includes('sekolah')) window.location.href = 'education.html';
+            else if (q.includes('exp') || q.includes('pengalaman') || q.includes('intern')) window.location.href = 'experience.html';
+            else if (q.includes('fam') || q.includes('keluarga')) window.location.href = 'family.html';
+            else if (q.includes('gal') || q.includes('gambar') || q.includes('photo')) window.location.href = 'gallery.html';
+            else if (q.includes('con') || q.includes('hubungi') || q.includes('email')) window.location.href = 'contact.html';
+            else if (window.find) window.find(q);
+        }
+
+        // 3. EN / BM Language Toggle
+        function switchLang(lang) {
+            localStorage.setItem('tiya_lang', lang);
+            document.getElementById('btnLangEN')?.classList.toggle('active', lang === 'EN');
+            document.getElementById('btnLangBM')?.classList.toggle('active', lang === 'BM');
+            document.querySelectorAll('[data-en][data-bm]').forEach(el => {
+                el.textContent = lang === 'BM' ? el.getAttribute('data-bm') : el.getAttribute('data-en');
+            });
+        }
+        switchLang(localStorage.getItem('tiya_lang') || 'EN');
+
+        // 4. 3D Tilt on Portrait Card
+        const card = document.getElementById('homePortrait3D');
+        if (card) {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+                card.style.transform = `rotateX(${(-y / 18).toFixed(2)}deg) rotateY(${(x / 18).toFixed(2)}deg)`;
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+            });
+        }
+
+        // 5. Optional Live Photo Upload Override
+        function triggerUpload(slot) {
+            const inp = document.getElementById('file_' + slot);
+            if (inp) inp.click();
+        }
+
+        function handleUpload(e, slot) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+                const img = document.getElementById('img_' + slot);
+                if (img) {
+                    img.src = ev.target.result;
+                    img.style.display = 'block';
+                }
+                try { localStorage.setItem('tiya_home_v2_' + slot, ev.target.result); } catch (err) {}
+            };
+            reader.readAsDataURL(file);
+        }
+
+        (function initPortrait() {
+            const saved = localStorage.getItem('tiya_home_v2_homeHero');
+            const img = document.getElementById('img_homeHero');
+            if (img && saved) {
+                img.src = saved;
+                img.style.display = 'block';
+            }
+        })();
+
+        // 6. 3D Floating Blue & Cream Stardust Background
+        const canvas = document.getElementById('bg3DCanvas');
+        const ctx = canvas.getContext('2d');
+        let w, h, mouseX = 0, mouseY = 0;
+
+        function resize() {
+            w = canvas.width = window.innerWidth;
+            h = canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resize);
+        resize();
+
+        document.addEventListener('mousemove', (e) => {
+            mouseX = (e.clientX - w / 2) * 0.001;
+            mouseY = (e.clientY - h / 2) * 0.001;
+        });
+
+        let rot = 0;
+        function render3D() {
+            rot += 0.008;
+            ctx.clearRect(0, 0, w, h);
+
+            const particles = 70;
+            for (let i = 0; i < particles; i++) {
+                const theta = (i / particles) * Math.PI * 2 + rot + mouseX * 2;
+                const phi = (i % 7) * 0.45 + rot * 0.6 + mouseY * 2;
+                const radius = 210 + (i % 4) * 35;
+
+                const x = radius * Math.cos(theta) * Math.sin(phi);
+                const y = radius * Math.cos(phi);
+                const z = radius * Math.sin(theta) * Math.sin(phi);
+
+                const scale = 600 / (600 + z);
+                const sx = w * 0.8 + x * scale;
+                const sy = h * 0.45 + y * scale;
+                const r = Math.max(0.8, 2.2 * scale);
+
+                ctx.beginPath();
+                ctx.arc(sx, sy, r, 0, Math.PI * 2);
+                ctx.fillStyle = i % 2 === 0
+                    ? `rgba(120, 175, 240, ${0.32 * scale})`
+                    : `rgba(244, 236, 224, ${0.36 * scale})`;
+                ctx.fill();
+            }
+
+            requestAnimationFrame(render3D);
+        }
+        render3D();
+    </script>
+
+</body>
+</html>
